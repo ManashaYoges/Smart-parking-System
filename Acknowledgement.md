@@ -4,7 +4,7 @@ Team :
 Bharatheesha S 		CB.SC.U4CSE24505
 Manasha P Y 		CB.SC.U4CSE24525
 Mithuraa S  		CB.SC.U4CSE24527
-S Srinithi 		CB.SC.U4CSE24542
+S Srinithi 		    CB.SC.U4CSE24542
 
 
 We would like to express our sincere gratitude to our project mentor, **Dr. A. Baskar**, for his valuable guidance, continuous support, and encouragement throughout the development of our project, **"Smart Parking System using STM32 and ESP32."**
@@ -15,9 +15,6 @@ We also thank our faculty members and everyone who contributed directly or indir
 
 
 **Project Mentor:** Dr. A. Baskar
-
 **Course:** 23CSE304 – Embedded Systems
-
 **Department:** Computer Science and Engineering
-
 **Institution:** School of Computing, Amrita Vishwa Vidyapeetham, Coimbatore, India.
